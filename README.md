@@ -1,5 +1,9 @@
 # ChatMERN - Real-Time Chat Application
 
+## Live Demo
+
+🔗 Live Application: https://mern-chat-app-alpha-liard.vercel.app/login
+
 ## Overview
 
 ChatMERN is a full-stack real-time messaging application built using the MERN stack and Socket.IO. The platform enables users to communicate instantly through a responsive chat interface while ensuring reliable message delivery and persistent conversation storage.
